@@ -34,4 +34,14 @@ Base de données MongoDB Atlas (une base par site), stockage d'images Cloudflare
 
 ## 5. Le design, pour que le site ne fasse pas « fait par une IA »
 
-Installez les skills de design fournis à part (dossier `skills-design`) dans `~/.claude/skills/`, puis demandez à Claude, avant de dessiner le site : « utilise le skill design-taste-frontend et propose-moi une direction en cinq lignes avant de coder ». Les règles de la section « design, animation et référencement » du CLAUDE.md s'appliquent à tout passage de design.
+Ces skills sont publics et gratuits. Collez cette consigne une fois dans Claude Code, sur votre serveur :
+
+```
+Installe pour Claude Code, au niveau utilisateur (disponibles dans tous mes projets), ces skills de design depuis leurs dépôts officiels, en suivant le README de chacun :
+1. design-taste-frontend : https://github.com/Leonxlnx/taste-skill (npx skills add https://github.com/Leonxlnx/taste-skill --skill "design-taste-frontend")
+2. Les skills d'Emil Kowalski, au moins emil-design-eng, animate, review-animations et find-animation-opportunities : https://github.com/emilkowalski/skills (npx skills@latest add emilkowalski/skills)
+3. unslop : https://github.com/heydamir/unslop (claude plugin install unslop --marketplace heydamir/unslop)
+Vérifie ensuite qu'ils apparaissent dans la liste des skills et dis-moi ce qui est installé. Puis ajoute dans mon ~/.claude/CLAUDE.md : « Avant de dessiner un site client, utiliser le skill design-taste-frontend et proposer une direction en cinq lignes avant de coder. Le design ne doit jamais coûter de référencement : appliquer les règles du CLAUDE.md du projet. »
+```
+
+Ensuite, pour chaque site : « utilise le skill design-taste-frontend et propose-moi une direction en cinq lignes avant de coder ». Pour reprendre un écran qui a l'air généré : « /unslop ».
